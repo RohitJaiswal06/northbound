@@ -1,0 +1,16 @@
+{
+  "name": "northbound-travel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "razorpay": "^2.9.6",
+    "@supabase/supabase-js": "^2.57.0"
+  }
+}
